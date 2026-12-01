@@ -1,0 +1,8 @@
+command_id: 797.79A.221248
+test_cases:
+- expected_values:
+    LEAF_HVBAT_I: -1.5
+  response: 79A05621248FFFD
+- expected_values:
+    LEAF_HVBAT_I: -0.5
+  response: 79A05621248FFFF
