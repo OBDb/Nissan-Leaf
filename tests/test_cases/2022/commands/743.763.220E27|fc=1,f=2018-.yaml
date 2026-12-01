@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEAF_TP_RR: 255.10603
   response: '76304620E2794'
+- expected_values:
+    LEAF_TP_RR: 256.82972
+  response: '76304620E2795'

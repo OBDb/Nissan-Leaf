@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     LEAF_MOTOR_TQ: 0
   response: 79A056212540000
+- expected_values:
+    LEAF_MOTOR_TQ: 7.5
+  response: 79A0562125401E0
+- expected_values:
+    LEAF_MOTOR_TQ: 20.5
+  response: 79A056212540520
+- expected_values:
+    LEAF_MOTOR_TQ: 34.5
+  response: 79A0562125408A0
+- expected_values:
+    LEAF_MOTOR_TQ: 42.5
+  response: 79A056212540AA0
+- expected_values:
+    LEAF_MOTOR_TQ: 66
+  response: 79A056212541080
+- expected_values:
+    LEAF_MOTOR_TQ: -60.5
+  response: 79A05621254F0E0

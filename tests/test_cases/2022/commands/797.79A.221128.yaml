@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     LEAF_MOTOR_TQ_NOMINAL: 0
   response: 79A056211280000
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: 2.6875
+  response: 79A0562112800AC
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: 20.42188
+  response: 79A05621128051B
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: 37.79688
+  response: 79A056211280973
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: 39.07812
+  response: 79A0562112809C5
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: 59.25
+  response: 79A056211280ED0
+- expected_values:
+    LEAF_MOTOR_TQ_NOMINAL: -61.26562
+  response: 79A05621128F0AF

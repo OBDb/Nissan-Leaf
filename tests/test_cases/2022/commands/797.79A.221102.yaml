@@ -4,5 +4,23 @@ test_cases:
     LEAF_VSS_VCM: 0
   response: 79A0462110200
 - expected_values:
+    LEAF_VSS_VCM: 3
+  response: 79A0462110203
+- expected_values:
+    LEAF_VSS_VCM: 18
+  response: 79A0462110212
+- expected_values:
     LEAF_VSS_VCM: 33
   response: 79A0462110221
+- expected_values:
+    LEAF_VSS_VCM: 37
+  response: 79A0462110225
+- expected_values:
+    LEAF_VSS_VCM: 49
+  response: 79A0462110231
+- expected_values:
+    LEAF_VSS_VCM: 53
+  response: 79A0462110235
+- expected_values:
+    LEAF_VSS_VCM: 54
+  response: 79A0462110236

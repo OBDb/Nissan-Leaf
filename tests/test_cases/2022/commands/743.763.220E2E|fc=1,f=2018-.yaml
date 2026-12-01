@@ -4,5 +4,8 @@ test_cases:
     LEAF_RANGE: null
   response: 76305620E2E0000
 - expected_values:
-    LEAF_RANGE: null
-  response: 76305620E2E07FF
+    LEAF_RANGE: 160
+  response: 76305620E2E00A0
+- expected_values:
+    LEAF_RANGE: 181
+  response: 76305620E2E00B5
