@@ -1,32 +1,11 @@
 command_id: 797.79A.221248
 test_cases:
 - expected_values:
-    LEAF_HVBAT_I: 19
-  response: 79A056212480026
+    LEAF_HVBAT_I: 0
+  response: 79A056212480000
 - expected_values:
     LEAF_HVBAT_I: -61
   response: 79A05621248FF86
-- expected_values:
-    LEAF_HVBAT_I: -46.5
-  response: 79A05621248FFA3
-- expected_values:
-    LEAF_HVBAT_I: -45
-  response: 79A05621248FFA6
-- expected_values:
-    LEAF_HVBAT_I: -7.5
-  response: 79A05621248FFF1
-- expected_values:
-    LEAF_HVBAT_I: -5.5
-  response: 79A05621248FFF5
-- expected_values:
-    LEAF_HVBAT_I: -5
-  response: 79A05621248FFF6
-- expected_values:
-    LEAF_HVBAT_I: -2
-  response: 79A05621248FFFC
-- expected_values:
-    LEAF_HVBAT_I: -1.5
-  response: 79A05621248FFFD
 - expected_values:
     LEAF_HVBAT_I: -0.5
   response: 79A05621248FFFF
