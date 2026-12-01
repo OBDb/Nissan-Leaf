@@ -11,6 +11,11 @@ test_cases:
     7BB100C616119981DAF
     7BB21FF1D161DAF03FF
 - expected_values:
+    LEAF_HVBAT_SOH: 76.16
+  response: |-
+    7BB100C616119B91DC0
+    7BB21FF1D161DC003FF
+- expected_values:
     LEAF_HVBAT_SOH: 76.55
   response: |-
     7BB100C616119FF1DE7
