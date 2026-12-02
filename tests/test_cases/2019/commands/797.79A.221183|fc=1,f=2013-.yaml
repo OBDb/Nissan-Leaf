@@ -1,8 +1,8 @@
 command_id: 797.79A.221183|fc=1,f=2013-
 test_cases:
 - expected_values:
-    LEAF_12V_CURR: 0.38281
-  response: 79A056211830062
+    LEAF_12V_CURR: 0.16797
+  response: 79A05621183002B
 - expected_values:
     LEAF_12V_CURR: -3.01953
   response: 79A05621183FCFB
