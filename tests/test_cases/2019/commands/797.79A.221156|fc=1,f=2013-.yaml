@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEAF_GEAR: DRIVE
   response: 79A0462115604
+- expected_values:
+    LEAF_GEAR: ECO
+  response: 79A0462115607
