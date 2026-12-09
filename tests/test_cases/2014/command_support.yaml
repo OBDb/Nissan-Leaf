@@ -34,6 +34,8 @@ supported_commands_by_ecu:
   - 79B.7BB.2103|fc=1:LEAF_MAX_CELL_V,LEAF_MIN_CELL_V
   - 79B.7BB.2161|fc=1:LEAF_HVBAT_SOH
 unsupported_commands_by_ecu:
+  "707":
+  - 707.727.220103:LEAF_TURN_SIGNAL_LEFT,LEAF_TURN_SIGNAL_RIGHT
   "743":
   - 743.763.2101|fc=1:LEAF_ODO_METER
   "744":
