@@ -1,0 +1,14 @@
+command_id: 740.760.221103|fc=1
+test_cases:
+- expected_values:
+    LEAF_ABS_FR_VSS: 0
+  response: '7600462110300'
+- expected_values:
+    LEAF_ABS_FR_VSS: 7
+  response: '7600462110307'
+- expected_values:
+    LEAF_ABS_FR_VSS: 39
+  response: '7600462110327'
+- expected_values:
+    LEAF_ABS_FR_VSS: 45
+  response: 760046211032D

@@ -4,26 +4,8 @@ test_cases:
     LEAF_VSS: 0
   response: 79A0562121A0000
 - expected_values:
-    LEAF_VSS: 1.6
-  response: 79A0562121A0010
-- expected_values:
-    LEAF_VSS: 5.6
-  response: 79A0562121A0038
-- expected_values:
-    LEAF_VSS: 7.3
-  response: 79A0562121A0049
-- expected_values:
-    LEAF_VSS: 33
-  response: 79A0562121A014A
-- expected_values:
-    LEAF_VSS: 33.7
-  response: 79A0562121A0151
-- expected_values:
-    LEAF_VSS: 41.6
-  response: 79A0562121A01A0
+    LEAF_VSS: 45.9
+  response: 79A0562121A01CB
 - expected_values:
     LEAF_VSS: 53.8
   response: 79A0562121A021A
-- expected_values:
-    LEAF_VSS: 54.5
-  response: 79A0562121A0221

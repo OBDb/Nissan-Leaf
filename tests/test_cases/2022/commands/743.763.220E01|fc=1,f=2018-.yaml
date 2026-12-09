@@ -4,6 +4,12 @@ test_cases:
     LEAF_ODO: 32699
   response: 76306620E01007FBB
 - expected_values:
+    LEAF_ODO: 39874
+  response: 76306620E01009BC2
+- expected_values:
+    LEAF_ODO: 39875
+  response: 76306620E01009BC3
+- expected_values:
     LEAF_ODO: 41991
   response: 76306620E0100A407
 - expected_values:
