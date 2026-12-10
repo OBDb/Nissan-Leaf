@@ -4,5 +4,5 @@ test_cases:
     LEAF_ABS_FL_VSS: 0
   response: '7600462110200'
 - expected_values:
-    LEAF_ABS_FL_VSS: 60
-  response: 760046211023C
+    LEAF_ABS_FL_VSS: 77
+  response: 760046211024D
