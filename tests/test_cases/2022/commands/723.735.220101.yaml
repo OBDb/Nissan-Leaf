@@ -4,20 +4,8 @@ test_cases:
     LEAF_YAW_RATE: 0
   response: '735056201010000'
 - expected_values:
-    LEAF_YAW_RATE: 0.2
-  response: '735056201010002'
+    LEAF_YAW_RATE: -25.7
+  response: 73505620101FEFF
 - expected_values:
-    LEAF_YAW_RATE: 0.4
-  response: '735056201010004'
-- expected_values:
-    LEAF_YAW_RATE: 2.7
-  response: 73505620101001B
-- expected_values:
-    LEAF_YAW_RATE: -0.3
-  response: 73505620101FFFD
-- expected_values:
-    LEAF_YAW_RATE: -0.2
-  response: 73505620101FFFE
-- expected_values:
-    LEAF_YAW_RATE: -0.1
-  response: 73505620101FFFF
+    LEAF_YAW_RATE: -19.5
+  response: 73505620101FF3D

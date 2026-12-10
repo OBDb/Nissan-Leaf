@@ -10,5 +10,11 @@ test_cases:
     LEAF_RANGE: 181
   response: 76305620E2E00B5
 - expected_values:
+    LEAF_RANGE: 300
+  response: 76305620E2E012C
+- expected_values:
+    LEAF_RANGE: 303
+  response: 76305620E2E012F
+- expected_values:
     LEAF_RANGE: 308
   response: 76305620E2E0134

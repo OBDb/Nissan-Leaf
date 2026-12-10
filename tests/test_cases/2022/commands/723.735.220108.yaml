@@ -4,20 +4,8 @@ test_cases:
     LEAF_RADAR_SPEED: 0
   response: '735056201080000'
 - expected_values:
-    LEAF_RADAR_SPEED: 0.1
-  response: '735056201080001'
-- expected_values:
-    LEAF_RADAR_SPEED: -13.1
-  response: 73505620108FF7D
-- expected_values:
-    LEAF_RADAR_SPEED: -12.8
-  response: 73505620108FF80
-- expected_values:
-    LEAF_RADAR_SPEED: -3.3
-  response: 73505620108FFDF
-- expected_values:
-    LEAF_RADAR_SPEED: -2.4
-  response: 73505620108FFE8
+    LEAF_RADAR_SPEED: -21.3
+  response: 73505620108FF2B
 - expected_values:
     LEAF_RADAR_SPEED: -0.6
   response: 73505620108FFFA
