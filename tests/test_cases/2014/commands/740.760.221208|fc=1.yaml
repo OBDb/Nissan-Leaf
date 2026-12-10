@@ -1,8 +1,8 @@
 command_id: 740.760.221208|fc=1
 test_cases:
 - expected_values:
-    LEAF_ABS_STEER_ANG: 2
-  response: '760056212080014'
+    LEAF_ABS_STEER_ANG: 0.6
+  response: '760056212080006'
 - expected_values:
     LEAF_ABS_STEER_ANG: -20.2
   response: 76005621208FF36
