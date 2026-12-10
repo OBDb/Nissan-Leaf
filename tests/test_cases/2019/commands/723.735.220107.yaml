@@ -1,0 +1,29 @@
+command_id: 723.735.220107
+test_cases:
+- expected_values:
+    LEAF_RADAR_DISTANCE: 0.3
+  response: '735056201070003'
+- expected_values:
+    LEAF_RADAR_DISTANCE: 1.5
+  response: 73505620107000F
+- expected_values:
+    LEAF_RADAR_DISTANCE: 3.1
+  response: 73505620107001F
+- expected_values:
+    LEAF_RADAR_DISTANCE: 3.5
+  response: '735056201070023'
+- expected_values:
+    LEAF_RADAR_DISTANCE: 6.1
+  response: 73505620107003D
+- expected_values:
+    LEAF_RADAR_DISTANCE: 10
+  response: '735056201070064'
+- expected_values:
+    LEAF_RADAR_DISTANCE: 10.7
+  response: 73505620107006B
+- expected_values:
+    LEAF_RADAR_DISTANCE: 12.7
+  response: 73505620107007F
+- expected_values:
+    LEAF_RADAR_DISTANCE: 15.9
+  response: 73505620107009F

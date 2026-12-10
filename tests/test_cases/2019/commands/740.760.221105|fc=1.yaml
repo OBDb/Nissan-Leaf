@@ -1,0 +1,26 @@
+command_id: 740.760.221105|fc=1
+test_cases:
+- expected_values:
+    LEAF_ABS_RR_VSS: 0
+  response: '7600462110500'
+- expected_values:
+    LEAF_ABS_RR_VSS: 8
+  response: '7600462110508'
+- expected_values:
+    LEAF_ABS_RR_VSS: 19
+  response: '7600462110513'
+- expected_values:
+    LEAF_ABS_RR_VSS: 21
+  response: '7600462110515'
+- expected_values:
+    LEAF_ABS_RR_VSS: 30
+  response: 760046211051E
+- expected_values:
+    LEAF_ABS_RR_VSS: 35
+  response: '7600462110523'
+- expected_values:
+    LEAF_ABS_RR_VSS: 37
+  response: '7600462110525'
+- expected_values:
+    LEAF_ABS_RR_VSS: 38
+  response: '7600462110526'
