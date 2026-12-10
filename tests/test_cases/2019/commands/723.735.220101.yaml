@@ -1,0 +1,32 @@
+command_id: 723.735.220101
+test_cases:
+- expected_values:
+    LEAF_YAW_RATE: 0.1
+  response: '735056201010001'
+- expected_values:
+    LEAF_YAW_RATE: 0.2
+  response: '735056201010002'
+- expected_values:
+    LEAF_YAW_RATE: 3.1
+  response: 73505620101001F
+- expected_values:
+    LEAF_YAW_RATE: 6.3
+  response: 73505620101003F
+- expected_values:
+    LEAF_YAW_RATE: 10.6
+  response: 73505620101006A
+- expected_values:
+    LEAF_YAW_RATE: -30
+  response: 73505620101FED4
+- expected_values:
+    LEAF_YAW_RATE: -22.6
+  response: 73505620101FF1E
+- expected_values:
+    LEAF_YAW_RATE: -5.7
+  response: 73505620101FFC7
+- expected_values:
+    LEAF_YAW_RATE: -3
+  response: 73505620101FFE2
+- expected_values:
+    LEAF_YAW_RATE: -0.4
+  response: 73505620101FFFC

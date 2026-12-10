@@ -1,0 +1,32 @@
+command_id: 723.735.220108
+test_cases:
+- expected_values:
+    LEAF_RADAR_SPEED: 0
+  response: '735056201080000'
+- expected_values:
+    LEAF_RADAR_SPEED: 0.2
+  response: '735056201080002'
+- expected_values:
+    LEAF_RADAR_SPEED: -10.2
+  response: 73505620108FF9A
+- expected_values:
+    LEAF_RADAR_SPEED: -9.5
+  response: 73505620108FFA1
+- expected_values:
+    LEAF_RADAR_SPEED: -8.3
+  response: 73505620108FFAD
+- expected_values:
+    LEAF_RADAR_SPEED: -8
+  response: 73505620108FFB0
+- expected_values:
+    LEAF_RADAR_SPEED: -5.1
+  response: 73505620108FFCD
+- expected_values:
+    LEAF_RADAR_SPEED: -1.1
+  response: 73505620108FFF5
+- expected_values:
+    LEAF_RADAR_SPEED: -0.5
+  response: 73505620108FFFB
+- expected_values:
+    LEAF_RADAR_SPEED: -0.2
+  response: 73505620108FFFE

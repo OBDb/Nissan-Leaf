@@ -1,0 +1,32 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    LEAF_ABS_STEER_ANG: 2.9
+  response: 76005621208001D
+- expected_values:
+    LEAF_ABS_STEER_ANG: 3
+  response: 76005621208001E
+- expected_values:
+    LEAF_ABS_STEER_ANG: 5
+  response: '760056212080032'
+- expected_values:
+    LEAF_ABS_STEER_ANG: 20.3
+  response: 7600562120800CB
+- expected_values:
+    LEAF_ABS_STEER_ANG: 82.5
+  response: '760056212080339'
+- expected_values:
+    LEAF_ABS_STEER_ANG: -224.7
+  response: 76005621208F739
+- expected_values:
+    LEAF_ABS_STEER_ANG: -71.4
+  response: 76005621208FD36
+- expected_values:
+    LEAF_ABS_STEER_ANG: -42.7
+  response: 76005621208FE55
+- expected_values:
+    LEAF_ABS_STEER_ANG: -28.3
+  response: 76005621208FEE5
+- expected_values:
+    LEAF_ABS_STEER_ANG: -1.8
+  response: 76005621208FFEE

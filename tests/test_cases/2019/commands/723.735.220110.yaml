@@ -1,0 +1,32 @@
+command_id: 723.735.220110
+test_cases:
+- expected_values:
+    LEAF_STEER_ANGLE: 0.4
+  response: '735056201100004'
+- expected_values:
+    LEAF_STEER_ANGLE: 1.7
+  response: '735056201100011'
+- expected_values:
+    LEAF_STEER_ANGLE: 39.2
+  response: '735056201100188'
+- expected_values:
+    LEAF_STEER_ANGLE: 258.5
+  response: 735056201100A19
+- expected_values:
+    LEAF_STEER_ANGLE: 263.4
+  response: 735056201100A4A
+- expected_values:
+    LEAF_STEER_ANGLE: -360
+  response: 73505620110F1F0
+- expected_values:
+    LEAF_STEER_ANGLE: -48.5
+  response: 73505620110FE1B
+- expected_values:
+    LEAF_STEER_ANGLE: -42.2
+  response: 73505620110FE5A
+- expected_values:
+    LEAF_STEER_ANGLE: -10.1
+  response: 73505620110FF9B
+- expected_values:
+    LEAF_STEER_ANGLE: -2.6
+  response: 73505620110FFE6
