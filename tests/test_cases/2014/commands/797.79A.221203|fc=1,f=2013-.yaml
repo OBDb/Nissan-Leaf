@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEAF_QCKCHRG_CNT: 121
   response: 79A056212030079
+- expected_values:
+    LEAF_QCKCHRG_CNT: 127
+  response: 79A05621203007F
