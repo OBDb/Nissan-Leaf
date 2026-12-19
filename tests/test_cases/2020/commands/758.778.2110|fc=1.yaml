@@ -1,0 +1,56 @@
+command_id: 758.778.2110|fc=1
+test_cases:
+- expected_values:
+    LEAF_WHL_1_P: 36.25
+    LEAF_WHL_2_P: 34.25
+    LEAF_WHL_3_P: 33.5
+    LEAF_WHL_4_P: 40
+  response: |-
+    778100F611000009189
+    7782186A0F865007272
+    778227272FFFFFFFFFF
+- expected_values:
+    LEAF_WHL_1_P: 35.75
+    LEAF_WHL_2_P: 34.25
+    LEAF_WHL_3_P: 33.5
+    LEAF_WHL_4_P: 40
+  response: |-
+    778100F6110044C8F89
+    7782186A0F8AA007272
+    778227272FFFFFFFFFF
+- expected_values:
+    LEAF_WHL_1_P: 35
+    LEAF_WHL_2_P: 33.5
+    LEAF_WHL_3_P: 33
+    LEAF_WHL_4_P: 39.75
+  response: |-
+    778100F61100C1C8C86
+    77821849FF8AA007272
+    778227272FFFFFFFFFF
+- expected_values:
+    LEAF_WHL_1_P: 35
+    LEAF_WHL_2_P: 33
+    LEAF_WHL_3_P: 33
+    LEAF_WHL_4_P: 39.75
+  response: |-
+    778100F611011F88C84
+    77821849FF8AA007272
+    778227272FFFFFFFFFF
+- expected_values:
+    LEAF_WHL_1_P: 36.25
+    LEAF_WHL_2_P: 34.75
+    LEAF_WHL_3_P: 34.5
+    LEAF_WHL_4_P: 40
+  response: |-
+    778100F61101B58918B
+    778218AA0F865007272
+    778227272FFFFFFFFFF
+- expected_values:
+    LEAF_WHL_1_P: 35.75
+    LEAF_WHL_2_P: 34.25
+    LEAF_WHL_3_P: 33.5
+    LEAF_WHL_4_P: 40
+  response: |-
+    778100F61101DB08F89
+    7782186A0F86A007272
+    778227272FFFFFFFFFF

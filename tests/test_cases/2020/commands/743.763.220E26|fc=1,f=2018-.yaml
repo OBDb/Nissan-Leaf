@@ -4,8 +4,8 @@ test_cases:
     LEAF_TP_FL: null
   response: '76304620E2600'
 - expected_values:
-    LEAF_TP_FL: 246.48758
-  response: 76304620E268F
+    LEAF_TP_FL: 241.31652
+  response: 76304620E268C
 - expected_values:
     LEAF_TP_FL: 268.89555
   response: 76304620E269C
