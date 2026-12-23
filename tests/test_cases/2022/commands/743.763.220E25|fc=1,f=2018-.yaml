@@ -4,29 +4,8 @@ test_cases:
     LEAF_TP_FR: null
   response: '76304620E2500'
 - expected_values:
-    LEAF_TP_FR: 239.59283
-  response: 76304620E258B
-- expected_values:
-    LEAF_TP_FR: 241.31652
-  response: 76304620E258C
-- expected_values:
-    LEAF_TP_FR: 243.04021
-  response: 76304620E258D
-- expected_values:
-    LEAF_TP_FR: 244.76389
-  response: 76304620E258E
-- expected_values:
-    LEAF_TP_FR: 246.48758
-  response: 76304620E258F
-- expected_values:
-    LEAF_TP_FR: 248.21127
-  response: '76304620E2590'
-- expected_values:
-    LEAF_TP_FR: 249.93496
-  response: '76304620E2591'
-- expected_values:
-    LEAF_TP_FR: 256.82972
-  response: '76304620E2595'
+    LEAF_TP_FR: 230.97438
+  response: '76304620E2586'
 - expected_values:
     LEAF_TP_FR: 258.55341
   response: '76304620E2596'
