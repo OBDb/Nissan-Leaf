@@ -4,8 +4,8 @@ test_cases:
     LEAF_VSS: 0
   response: 79A0562121A0000
 - expected_values:
-    LEAF_VSS: 24.8
-  response: 79A0562121A00F8
+    LEAF_VSS: 50.8
+  response: 79A0562121A01FC
 - expected_values:
     LEAF_VSS: 85.5
   response: 79A0562121A0357
