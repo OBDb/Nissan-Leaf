@@ -1,0 +1,16 @@
+command_id: 79B.7BB.2104
+test_cases:
+# Synthetic 14-byte data block with four populated thermistor slots.
+- expected_values:
+    LEAF_HVBAT_THERM_1_RAW: 593
+    LEAF_HVBAT_THERM_2_RAW: 589
+    LEAF_HVBAT_THERM_3_RAW: 599
+    LEAF_HVBAT_THERM_4_RAW: 600
+    LEAF_HVBAT_PACK_1_T: 12
+    LEAF_HVBAT_PACK_2_T: 13
+    LEAF_HVBAT_PACK_4_T: 11
+    LEAF_HVBAT_PACK_5_T: 12
+  response: |-
+    7BB1010610402510C02
+    7BB214D0D02570C0258
+    7BB220B0C00FFFFFFFF
