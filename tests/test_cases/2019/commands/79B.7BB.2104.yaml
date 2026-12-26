@@ -1,0 +1,17 @@
+command_id: 79B.7BB.2104
+test_cases:
+# Synthetic 29-byte data block with distinct slots and an absent third probe.
+- expected_values:
+    LEAF_HVBAT_THERM_1_RAW: 525
+    LEAF_HVBAT_THERM_2_RAW: 515
+    LEAF_HVBAT_THERM_4_RAW: 523
+    LEAF_HVBAT_PACK_1_T: 19
+    LEAF_HVBAT_PACK_2_T: 20
+    LEAF_HVBAT_PACK_4_T: 19
+    LEAF_HVBAT_PACK_5_T: 19
+  response: |-
+    7BB101F6104020D1302
+    7BB210314FFFFFF020B
+    7BB2213130001020304
+    7BB2305060708090A0B
+    7BB240C0D0E0FFFFFFF

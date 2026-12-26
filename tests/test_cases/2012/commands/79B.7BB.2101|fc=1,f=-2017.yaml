@@ -1,6 +1,7 @@
 command_id: 79B.7BB.2101|fc=1,f=-2017
 test_cases:
 - expected_values:
+    LEAF_HVBAT_AUX_V_PRE18: 14.579
     LEAF_HVBAT_CAP_PRE18: 32.0062
     LEAF_HVBAT_SOC_PRE18: 34.0523
     LEAF_HVBAT_VOLT_PRE18: 369.46

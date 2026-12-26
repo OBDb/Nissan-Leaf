@@ -264,15 +264,17 @@
   ]},
 { "hdr": "79B", "rax": "7BB", "fcm1": true, "cmd": {"21": "01"}, "freq": 1, "filter": { "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2016] },
   "signals": [
-    {"id": "LEAF_HVBAT_VOLT_PRE18", "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 655,  "div": 100,   "unit": "volts"       }, "name": "High voltage battery voltage",  "suggestedMetric": "tractionBatteryVoltage"},
-    {"id": "LEAF_HVBAT_SOC_PRE18",  "path": "Battery", "fmt": {"bix": 232, "len": 24, "max": 100,  "div": 10000, "unit": "percent"     }, "name": "High voltage battery charge",   "suggestedMetric": "stateOfCharge"},
-    {"id": "LEAF_HVBAT_CAP_PRE18",  "path": "Battery", "fmt": {"bix": 264, "len": 24, "max": 1000, "div": 10000, "unit": "ampereHours" }, "name": "High voltage battery capacity"}
+    {"id": "LEAF_HVBAT_VOLT_PRE18",  "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 655,  "div": 100,                                "unit": "volts"       }, "name": "High voltage battery voltage",          "suggestedMetric": "tractionBatteryVoltage"},
+    {"id": "LEAF_HVBAT_AUX_V_PRE18", "path": "Battery", "fmt": {"bix": 160, "len": 16, "max": 20,   "div": 1000,  "nullmin": 6, "nullmax": 20, "unit": "volts"       }, "name": "Auxiliary battery voltage at the pack", "description": "12 V supply measured by the battery controller. Check readings during startup against a meter."},
+    {"id": "LEAF_HVBAT_SOC_PRE18",   "path": "Battery", "fmt": {"bix": 232, "len": 24, "max": 100,  "div": 10000,                              "unit": "percent"     }, "name": "High voltage battery charge",           "suggestedMetric": "stateOfCharge"},
+    {"id": "LEAF_HVBAT_CAP_PRE18",   "path": "Battery", "fmt": {"bix": 264, "len": 24, "max": 1000, "div": 10000,                              "unit": "ampereHours" }, "name": "High voltage battery capacity"}
   ]},
 { "hdr": "79B", "rax": "7BB", "fcm1": true, "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2018 }, "dbgfilter": { "years": [2023], "from": 2025 },
   "signals": [
-    {"id": "LEAF_HVBAT_VOLT", "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 655,  "div": 100,               "unit": "volts"       }, "name": "High voltage battery voltage",  "suggestedMetric": "tractionBatteryVoltage"},
-    {"id": "LEAF_HVBAT_SOC",  "path": "Battery", "fmt": {"bix": 248, "len": 24, "max": 100,  "div": 8190,  "add": -17, "unit": "percent"     }, "name": "High voltage battery charge",   "suggestedMetric": "stateOfCharge"},
-    {"id": "LEAF_HVBAT_CAP",  "path": "Battery", "fmt": {"bix": 280, "len": 24, "max": 1000, "div": 10000,             "unit": "ampereHours" }, "name": "High voltage battery capacity"}
+    {"id": "LEAF_HVBAT_VOLT",  "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 655,  "div": 100,                                            "unit": "volts"       }, "name": "High voltage battery voltage",          "suggestedMetric": "tractionBatteryVoltage"},
+    {"id": "LEAF_HVBAT_AUX_V", "path": "Battery", "fmt": {"bix": 160, "len": 16, "max": 20,   "div": 1000,              "nullmin": 6, "nullmax": 20, "unit": "volts"       }, "name": "Auxiliary battery voltage at the pack", "description": "12 V supply measured by the battery controller. Check readings during startup against a meter."},
+    {"id": "LEAF_HVBAT_SOC",   "path": "Battery", "fmt": {"bix": 248, "len": 24, "max": 100,  "div": 8190,  "add": -17,                              "unit": "percent"     }, "name": "High voltage battery charge",           "suggestedMetric": "stateOfCharge"},
+    {"id": "LEAF_HVBAT_CAP",   "path": "Battery", "fmt": {"bix": 280, "len": 24, "max": 1000, "div": 10000,                                          "unit": "ampereHours" }, "name": "High voltage battery capacity"}
   ]},
 { "hdr": "79B", "rax": "7BB", "dbg": true, "cmd": {"21": "02"}, "freq": 30,
   "signals": [
@@ -382,10 +384,14 @@
   ]},
 { "hdr": "79B", "rax": "7BB", "dbg": true, "cmd": {"21": "04"}, "freq": 30,
   "signals": [
-    {"id": "LEAF_HVBAT_PACK_1_T", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "HV battery pack 1 temperature"},
-    {"id": "LEAF_HVBAT_PACK_2_T", "path": "Battery", "fmt": {"bix": 40, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "HV battery pack 2 temperature"},
-    {"id": "LEAF_HVBAT_PACK_4_T", "path": "Battery", "fmt": {"bix": 88, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "HV battery pack 4 temperature"},
-    {"id": "LEAF_HVBAT_PACK_5_T", "path": "Battery", "fmt": {"bix": 96, "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "HV battery pack 5 temperature"}
+    {"id": "LEAF_HVBAT_THERM_1_RAW", "path": "Battery", "fmt": {           "len": 16, "max": 65535,                            "nullmax": 65535, "unit": "scalar"  }, "name": "Battery thermistor 1 raw value", "description": "Unsigned sensor reading in wire order. An absent sensor reports 65535."},
+    {"id": "LEAF_HVBAT_PACK_1_T",    "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 1 temperature"},
+    {"id": "LEAF_HVBAT_THERM_2_RAW", "path": "Battery", "fmt": {"bix": 24, "len": 16, "max": 65535,                            "nullmax": 65535, "unit": "scalar"  }, "name": "Battery thermistor 2 raw value", "description": "Unsigned sensor reading in wire order. An absent sensor reports 65535."},
+    {"id": "LEAF_HVBAT_PACK_2_T",    "path": "Battery", "fmt": {"bix": 40, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 2 temperature"},
+    {"id": "LEAF_HVBAT_THERM_3_RAW", "path": "Battery", "fmt": {"bix": 48, "len": 16, "max": 65535,                            "nullmax": 65535, "unit": "scalar"  }, "name": "Battery thermistor 3 raw value", "description": "Unsigned sensor reading in wire order. An absent sensor reports 65535."},
+    {"id": "LEAF_HVBAT_THERM_4_RAW", "path": "Battery", "fmt": {"bix": 72, "len": 16, "max": 65535,                            "nullmax": 65535, "unit": "scalar"  }, "name": "Battery thermistor 4 raw value", "description": "Unsigned sensor reading in wire order. An absent sensor reports 65535."},
+    {"id": "LEAF_HVBAT_PACK_4_T",    "path": "Battery", "fmt": {"bix": 88, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 4 temperature"},
+    {"id": "LEAF_HVBAT_PACK_5_T",    "path": "Battery", "fmt": {"bix": 96, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 5 temperature"}
   ]},
 { "hdr": "79B", "rax": "7BB", "fcm1": true, "cmd": {"21": "0C"}, "freq": 3600, "dbgfilter": { "to": 2017, "years": [2021, 2023], "from": 2025 },
   "signals": [
@@ -393,7 +399,8 @@
   ]},
 { "hdr": "79B", "rax": "7BB", "fcm1": true, "cmd": {"21": "61"}, "freq": 3600, "dbgfilter": { "to": 2011, "years": [2016, 2023], "from": 2025 },
   "signals": [
-    {"id": "LEAF_HVBAT_SOH", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "High voltage battery health", "suggestedMetric": "stateOfHealth", "description": "When the battery is new, its health should be ~100%."}
+    {"id": "LEAF_HVBAT_HX",  "path": "Battery", "fmt": {           "len": 16, "max": 200.01, "div": 100, "nullmin": 0, "nullmax": 200.01, "unit": "percent" }, "name": "High voltage battery Hx index", "description": "Relative battery index reported by the controller. Values can exceed 100%. Its physical interpretation is uncertain."},
+    {"id": "LEAF_HVBAT_SOH", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 100,    "div": 100,                                  "unit": "percent" }, "name": "High voltage battery health",   "suggestedMetric": "stateOfHealth",                                                                                                    "description": "When the battery is new, its health should be ~100%."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1103"}, "freq": 5,
   "signals": [

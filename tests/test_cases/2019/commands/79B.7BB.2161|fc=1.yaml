@@ -1,6 +1,7 @@
 command_id: 79B.7BB.2161|fc=1
 test_cases:
 - expected_values:
+    LEAF_HVBAT_HX: 67.32
     LEAF_HVBAT_SOH: 79.93
   response: |-
     7BB114B61611A4C1F39
