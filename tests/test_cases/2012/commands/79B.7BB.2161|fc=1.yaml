@@ -7,11 +7,13 @@ test_cases:
     7BB100C61610AD3130C
     7BB21061305130C03FF
 - expected_values:
+    LEAF_HVBAT_HX: 27.74
     LEAF_HVBAT_SOH: 48.79
   response: |-
     7BB100C61610AD6130F
     7BB21061305130F03FF
 - expected_values:
+    LEAF_HVBAT_HX: 61.52
     LEAF_HVBAT_SOH: 78.63
   response: |-
     7BB100C616118081EB7

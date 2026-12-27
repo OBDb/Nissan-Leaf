@@ -1,6 +1,7 @@
 command_id: 79B.7BB.2161|fc=1
 test_cases:
 - expected_values:
+    LEAF_HVBAT_HX: 81.68
     LEAF_HVBAT_SOH: 89.85
   response: |-
     7BB114B61611FE82319
@@ -52,6 +53,7 @@ test_cases:
     7BB2E00920000210DFD
     7BB2FEEFD9FFFFFFFFF
 - expected_values:
+    LEAF_HVBAT_HX: 88.62
     LEAF_HVBAT_SOH: 90.88
   response: |-
     7BB114B6161229E2380
@@ -103,6 +105,7 @@ test_cases:
     7BB2E00560000215FFE
     7BB2F96FE2BFFFFFFFF
 - expected_values:
+    LEAF_HVBAT_HX: 88.63
     LEAF_HVBAT_SOH: 90.88
   response: |-
     7BB114B6161229F2380
@@ -154,6 +157,7 @@ test_cases:
     7BB2E00560000215FFE
     7BB2F96FE2BFFFFFFFF
 - expected_values:
+    LEAF_HVBAT_HX: 88.92
     LEAF_HVBAT_SOH: 90.87
   response: |-
     7BB114B616122BC237F
@@ -205,6 +209,7 @@ test_cases:
     7BB2E00560000215EFE
     7BB2F96FE2BFFFFFFFF
 - expected_values:
+    LEAF_HVBAT_HX: 88.96
     LEAF_HVBAT_SOH: 90.87
   response: |-
     7BB114B616122C0237F
@@ -256,6 +261,7 @@ test_cases:
     7BB2E00560000215EFE
     7BB2F96FE2BFFFFFFFF
 - expected_values:
+    LEAF_HVBAT_HX: 98.65
     LEAF_HVBAT_SOH: 91.31
   response: |-
     7BB114B6161268923AB
