@@ -393,6 +393,15 @@
     {"id": "LEAF_HVBAT_PACK_4_T",    "path": "Battery", "fmt": {"bix": 88, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 4 temperature"},
     {"id": "LEAF_HVBAT_PACK_5_T",    "path": "Battery", "fmt": {"bix": 96, "len": 8,  "max": 127,   "min": -128, "sign": true,                   "unit": "celsius" }, "name": "HV battery pack 5 temperature"}
   ]},
+{ "hdr": "79B", "rax": "7BB", "fcm1": true, "dbg": true, "cmd": {"21": "06"}, "freq": 30,
+  "signals": [
+    {"id": "LEAF_2106_RAW_1", "path": "ECU", "fmt": {            "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 1–4"},
+    {"id": "LEAF_2106_RAW_2", "path": "ECU", "fmt": {"bix": 32,  "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 5–8"},
+    {"id": "LEAF_2106_RAW_3", "path": "ECU", "fmt": {"bix": 64,  "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 9–12"},
+    {"id": "LEAF_2106_RAW_4", "path": "ECU", "fmt": {"bix": 96,  "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 13–16"},
+    {"id": "LEAF_2106_RAW_5", "path": "ECU", "fmt": {"bix": 128, "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 17–20"},
+    {"id": "LEAF_2106_RAW_6", "path": "ECU", "fmt": {"bix": 160, "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Raw reply 2106, bytes 21–24"}
+  ]},
 { "hdr": "79B", "rax": "7BB", "fcm1": true, "cmd": {"21": "0C"}, "freq": 3600, "dbgfilter": { "to": 2017, "years": [2021, 2023], "from": 2025 },
   "signals": [
     {"id": "LEAF_BAT_CONTROLLER_DIST", "path": "Trips", "fmt": {"bix": 8, "len": 32, "max": 4500, "unit": "scalar" }, "name": "Battery controller distance counter"}
